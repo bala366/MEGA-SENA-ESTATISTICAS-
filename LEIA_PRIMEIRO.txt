@@ -1,0 +1,29 @@
+☘ MEGA ESTUDO — REFEITO LIMPO
+
+Aplicativo separado do Mega-Sena Verde.
+
+A separação é feita da forma mais segura:
+- namespace Java permanece: br.com.megasena.verde
+- applicationId exclusivo: br.com.megaestudo.grupocampeao20
+
+O Android usa o applicationId para distinguir aplicativos instalados.
+Assim o Mega Estudo instala ao lado do Mega-Sena Verde sem substituir o outro.
+
+Não há segunda MainActivity nem pacote Java duplicado.
+
+Função:
+- carregar TXT da Mega-Sena;
+- procurar grupo campeão histórico de 20;
+- várias sementes;
+- relações de duplas;
+- backtest de todos os concursos;
+- refinamento por trocas 20 x 40;
+- Sena > Quina > Quadra > Terno > cobertura;
+- progresso visível;
+- PDF.
+
+
+CORREÇÃO DE COMPILAÇÃO — parseTxt
+- Corrigido erro MainActivity.java: cannot find symbol MegaEngine.parseTxt(InputStream).
+- Adicionado método MegaEngine.parseTxt(InputStream).
+- O método lê o TXT linha por linha e usa o parseDrawLine já existente.

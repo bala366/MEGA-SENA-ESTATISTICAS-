@@ -1,0 +1,15 @@
+MEGA_SENA_VERDE_15_MODULOS_GITHUB/
+├── .github/workflows/main.yml
+├── app/
+│   ├── build.gradle.kts
+│   └── src/main/
+│       ├── AndroidManifest.xml
+│       ├── java/br/com/megasena/verde/
+│       │   ├── MainActivity.java
+│       │   └── MegaEngine.java
+│       └── res/
+├── build.gradle.kts
+├── gradle.properties
+├── settings.gradle.kts
+├── LEIA_PRIMEIRO.txt
+└── ESTRUTURA_DO_PROJETO.txt
